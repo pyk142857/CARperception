@@ -1,5 +1,9 @@
 # TASK_STATE — mini 教学闭环已验证
 
+## 当前派发任务（2026-11-28）
+
+[前视连续失效下的 BEVFusion 历史补偿 GPU 验证](instruction/20261128_01_bevfusion_front_blackout_gpu.md)已派发给本地 Codex，待 RTX 4090 执行并回传。主对照为速度补偿 Cᵥ 与速度补偿加 LiDAR 射线验证 Dᵥ，固定 mini_val 和正式 val 片段。结果目录为 `reports/bev_ghosting_20261128/`。
+
 **2026-10-19 中心约定复核**：三组几何重算及十次官方 DetectionEval 完成，FP16/两组 pooling 不采用结论不变。TileLang GRAE 的历史等价和加速仅绑定原冻结输入；修正高度后的跟踪指标、NMS等价和30轮性能验收尚未重跑。[报告](reports/center_reassessment_20261019/analysis-report.md)。
 
 ## 2026-10-19 Rerun框与六相机对齐修正

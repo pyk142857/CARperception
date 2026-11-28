@@ -1,0 +1,688 @@
+{
+  "version": "v1.0-trainval",
+  "split": "val",
+  "selection": {
+    "requested_count": 3,
+    "selected_count": 3,
+    "min_speed_mps": 0.5,
+    "min_abs_front_lateral_speed_mps": 0.0,
+    "max_distance_m": 40.0,
+    "split_scene_count": 150,
+    "scanned_scene_count": 150,
+    "eligible_scene_count": 103,
+    "eligible_log_count": 18,
+    "selected_scenes_with_admitted_clean_history_same_front_instance": 3,
+    "scenes_with_admitted_motion": 63,
+    "scenes_with_admitted_2m_motion": 1,
+    "eligible_window_count": 1580,
+    "eligible_windows_by_scene": {
+      "scene-0003": 34,
+      "scene-0012": 0,
+      "scene-0013": 0,
+      "scene-0014": 0,
+      "scene-0015": 0,
+      "scene-0016": 36,
+      "scene-0017": 26,
+      "scene-0018": 10,
+      "scene-0035": 11,
+      "scene-0036": 10,
+      "scene-0038": 4,
+      "scene-0039": 7,
+      "scene-0092": 18,
+      "scene-0093": 0,
+      "scene-0094": 12,
+      "scene-0095": 23,
+      "scene-0096": 8,
+      "scene-0097": 0,
+      "scene-0098": 7,
+      "scene-0099": 15,
+      "scene-0100": 17,
+      "scene-0101": 16,
+      "scene-0102": 37,
+      "scene-0103": 33,
+      "scene-0104": 29,
+      "scene-0105": 0,
+      "scene-0106": 16,
+      "scene-0107": 20,
+      "scene-0108": 28,
+      "scene-0109": 16,
+      "scene-0110": 19,
+      "scene-0221": 20,
+      "scene-0268": 8,
+      "scene-0269": 18,
+      "scene-0270": 37,
+      "scene-0271": 0,
+      "scene-0272": 0,
+      "scene-0273": 18,
+      "scene-0274": 23,
+      "scene-0275": 37,
+      "scene-0276": 37,
+      "scene-0277": 34,
+      "scene-0278": 22,
+      "scene-0329": 0,
+      "scene-0330": 4,
+      "scene-0331": 0,
+      "scene-0332": 9,
+      "scene-0344": 19,
+      "scene-0345": 13,
+      "scene-0346": 12,
+      "scene-0519": 19,
+      "scene-0520": 13,
+      "scene-0521": 16,
+      "scene-0522": 12,
+      "scene-0523": 11,
+      "scene-0524": 6,
+      "scene-0552": 0,
+      "scene-0553": 28,
+      "scene-0554": 10,
+      "scene-0555": 10,
+      "scene-0556": 14,
+      "scene-0557": 6,
+      "scene-0558": 24,
+      "scene-0559": 21,
+      "scene-0560": 1,
+      "scene-0561": 14,
+      "scene-0562": 6,
+      "scene-0563": 28,
+      "scene-0564": 6,
+      "scene-0565": 35,
+      "scene-0625": 12,
+      "scene-0626": 2,
+      "scene-0627": 4,
+      "scene-0629": 0,
+      "scene-0630": 0,
+      "scene-0632": 0,
+      "scene-0633": 0,
+      "scene-0634": 0,
+      "scene-0635": 0,
+      "scene-0636": 0,
+      "scene-0637": 9,
+      "scene-0638": 5,
+      "scene-0770": 0,
+      "scene-0771": 21,
+      "scene-0775": 0,
+      "scene-0777": 0,
+      "scene-0778": 3,
+      "scene-0780": 4,
+      "scene-0781": 22,
+      "scene-0782": 5,
+      "scene-0783": 16,
+      "scene-0784": 0,
+      "scene-0794": 0,
+      "scene-0795": 7,
+      "scene-0796": 7,
+      "scene-0797": 0,
+      "scene-0798": 14,
+      "scene-0799": 0,
+      "scene-0800": 9,
+      "scene-0802": 3,
+      "scene-0904": 0,
+      "scene-0905": 3,
+      "scene-0906": 9,
+      "scene-0907": 0,
+      "scene-0908": 5,
+      "scene-0909": 0,
+      "scene-0910": 19,
+      "scene-0911": 7,
+      "scene-0912": 0,
+      "scene-0913": 0,
+      "scene-0914": 7,
+      "scene-0915": 25,
+      "scene-0916": 11,
+      "scene-0917": 26,
+      "scene-0919": 0,
+      "scene-0920": 13,
+      "scene-0921": 9,
+      "scene-0922": 11,
+      "scene-0923": 0,
+      "scene-0924": 3,
+      "scene-0925": 18,
+      "scene-0926": 13,
+      "scene-0927": 10,
+      "scene-0928": 20,
+      "scene-0929": 9,
+      "scene-0930": 18,
+      "scene-0931": 33,
+      "scene-0962": 1,
+      "scene-0963": 0,
+      "scene-0966": 19,
+      "scene-0967": 37,
+      "scene-0968": 0,
+      "scene-0969": 23,
+      "scene-0971": 11,
+      "scene-0972": 17,
+      "scene-1059": 0,
+      "scene-1060": 0,
+      "scene-1061": 0,
+      "scene-1062": 0,
+      "scene-1063": 0,
+      "scene-1064": 0,
+      "scene-1065": 0,
+      "scene-1066": 0,
+      "scene-1067": 6,
+      "scene-1068": 0,
+      "scene-1069": 0,
+      "scene-1070": 8,
+      "scene-1071": 3,
+      "scene-1072": 0,
+      "scene-1073": 0
+    },
+    "policy": "Official split. Per scene select a linked four-keyframe window with a moving in-FOV pedestrian/bicycle in any blind step. Rank windows by at least one 500 ms-admitted transition with GT displacement >=2 m, then an admitted clean-to-blind1 moving target also in the clean front FOV, then any admitted first-step motion, any admitted motion, any displacement >=2 m, earliest. Across scenes prioritize admitted >=2 m motion, admitted same-instance clean-to-blind1, any admitted first-step motion, any admitted motion, night+rain/night/rain/other, any >=2 m displacement, then scene name. One event per log. GT displacement is a selection opportunity, not a detection result. No model predictions used.",
+    "front_fov_test": "Global box center projected at CAM_FRONT timestamp using its calibrated sensor and ego pose, positive depth and within image bounds; not an occlusion label.",
+    "scene_0061": "train / mini_train; excluded from both evaluation splits."
+  },
+  "events": [
+    {
+      "scene_name": "scene-0276",
+      "scene_token": "201b7c65a61f4bc1a2333ea90ba9a932",
+      "log_token": "a5bb7f9dd1884f1ea0de299caefe7ef4",
+      "description": "Intersection, peds, cars, scooter, parked bicycle",
+      "location": "singapore-onenorth",
+      "description_tags": {
+        "night": false,
+        "rain": false
+      },
+      "frames": [
+        {
+          "sample_token": "50f8b4a1ce354890bcf834658cbb9e80",
+          "timestamp": 1531281922299297,
+          "phase": "clean",
+          "step": 0
+        },
+        {
+          "sample_token": "56e7460943344e33a5a657313541065e",
+          "timestamp": 1531281922699682,
+          "phase": "blind",
+          "step": 1
+        },
+        {
+          "sample_token": "f733cb92982f4f58a1ce5c427786491b",
+          "timestamp": 1531281923199517,
+          "phase": "blind",
+          "step": 2
+        },
+        {
+          "sample_token": "28285c367b2d468f850572ddcc7efac9",
+          "timestamp": 1531281923699955,
+          "phase": "blind",
+          "step": 3
+        }
+      ],
+      "front_vru_moved_at_least_2m": true,
+      "admitted_front_vru_moved_at_least_2m": true,
+      "admitted_front_vru_motion": true,
+      "first_blind_step_admitted_motion": true,
+      "first_blind_step_admitted_same_front_instance": true,
+      "history_timing_by_blind_step": {
+        "1": {
+          "admitted_500ms": true,
+          "oldest_previous_sensor": "CAM_FRONT_LEFT",
+          "oldest_previous_sensor_age_us": 444838,
+          "lidar_age_us": 400385,
+          "sample_age_us": 400385,
+          "included_previous_front": true
+        },
+        "2": {
+          "admitted_500ms": false,
+          "oldest_previous_sensor": "CAM_FRONT_LEFT",
+          "oldest_previous_sensor_age_us": 544673,
+          "lidar_age_us": 499835,
+          "sample_age_us": 499835,
+          "included_previous_front": false
+        },
+        "3": {
+          "admitted_500ms": false,
+          "oldest_previous_sensor": "CAM_FRONT_LEFT",
+          "oldest_previous_sensor_age_us": 545111,
+          "lidar_age_us": 500438,
+          "sample_age_us": 500438,
+          "included_previous_front": false
+        }
+      },
+      "selection_vrus_by_blind_step": {
+        "1": [
+          {
+            "instance_token": "8edec98b698e44b8987b1149732fc768",
+            "track_annotation_count": 15,
+            "previous_num_lidar_pts": 4,
+            "num_lidar_pts": 3,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 0,
+            "visibility_token": "3",
+            "previous_visibility_token": "3",
+            "class_name": "pedestrian",
+            "distance_m": 25.319,
+            "speed_mps": 1.508,
+            "front_lateral_speed_mps": -0.118,
+            "previous_keyframe_displacement_m": 0.604,
+            "moved_at_least_2m": false,
+            "previous_usable_fov_cameras": [
+              "CAM_FRONT"
+            ],
+            "current_usable_fov_cameras": []
+          },
+          {
+            "instance_token": "50004fd968b2449cb6e3b30d608c6155",
+            "track_annotation_count": 14,
+            "previous_num_lidar_pts": 3,
+            "num_lidar_pts": 4,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 0,
+            "visibility_token": "4",
+            "previous_visibility_token": "4",
+            "class_name": "pedestrian",
+            "distance_m": 25.693,
+            "speed_mps": 1.447,
+            "front_lateral_speed_mps": -0.19,
+            "previous_keyframe_displacement_m": 0.579,
+            "moved_at_least_2m": false,
+            "previous_usable_fov_cameras": [
+              "CAM_FRONT"
+            ],
+            "current_usable_fov_cameras": []
+          },
+          {
+            "instance_token": "d1477442d5d241469a1bb3b7c3c2bde7",
+            "track_annotation_count": 2,
+            "previous_num_lidar_pts": 2,
+            "num_lidar_pts": 1,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 0,
+            "visibility_token": "1",
+            "previous_visibility_token": "1",
+            "class_name": "pedestrian",
+            "distance_m": 36.118,
+            "speed_mps": 5.656,
+            "front_lateral_speed_mps": -0.595,
+            "previous_keyframe_displacement_m": 2.265,
+            "moved_at_least_2m": true,
+            "previous_usable_fov_cameras": [
+              "CAM_FRONT",
+              "CAM_FRONT_RIGHT"
+            ],
+            "current_usable_fov_cameras": [
+              "CAM_FRONT_RIGHT"
+            ]
+          }
+        ],
+        "2": [
+          {
+            "instance_token": "8edec98b698e44b8987b1149732fc768",
+            "track_annotation_count": 15,
+            "previous_num_lidar_pts": 3,
+            "num_lidar_pts": 5,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 0,
+            "visibility_token": "3",
+            "previous_visibility_token": "3",
+            "class_name": "pedestrian",
+            "distance_m": 22.232,
+            "speed_mps": 1.21,
+            "front_lateral_speed_mps": -0.091,
+            "previous_keyframe_displacement_m": 0.605,
+            "moved_at_least_2m": false,
+            "previous_usable_fov_cameras": [],
+            "current_usable_fov_cameras": []
+          },
+          {
+            "instance_token": "56ea1cd4d35844469618f3f218ea2018",
+            "track_annotation_count": 15,
+            "previous_num_lidar_pts": 2,
+            "num_lidar_pts": 3,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 0,
+            "visibility_token": "1",
+            "previous_visibility_token": "1",
+            "class_name": "pedestrian",
+            "distance_m": 38.55,
+            "speed_mps": 1.566,
+            "front_lateral_speed_mps": -0.135,
+            "previous_keyframe_displacement_m": 0.783,
+            "moved_at_least_2m": false,
+            "previous_usable_fov_cameras": [],
+            "current_usable_fov_cameras": []
+          },
+          {
+            "instance_token": "50004fd968b2449cb6e3b30d608c6155",
+            "track_annotation_count": 14,
+            "previous_num_lidar_pts": 4,
+            "num_lidar_pts": 5,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 0,
+            "visibility_token": "4",
+            "previous_visibility_token": "4",
+            "class_name": "pedestrian",
+            "distance_m": 22.657,
+            "speed_mps": 1.159,
+            "front_lateral_speed_mps": -0.149,
+            "previous_keyframe_displacement_m": 0.579,
+            "moved_at_least_2m": false,
+            "previous_usable_fov_cameras": [],
+            "current_usable_fov_cameras": []
+          }
+        ],
+        "3": [
+          {
+            "instance_token": "e19053bf51d144c0b9f0c349dcfe61de",
+            "track_annotation_count": 16,
+            "previous_num_lidar_pts": 3,
+            "num_lidar_pts": 4,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 0,
+            "visibility_token": "4",
+            "previous_visibility_token": "4",
+            "class_name": "pedestrian",
+            "distance_m": 38.753,
+            "speed_mps": 1.408,
+            "front_lateral_speed_mps": -0.017,
+            "previous_keyframe_displacement_m": 0.704,
+            "moved_at_least_2m": false,
+            "previous_usable_fov_cameras": [],
+            "current_usable_fov_cameras": []
+          },
+          {
+            "instance_token": "8edec98b698e44b8987b1149732fc768",
+            "track_annotation_count": 15,
+            "previous_num_lidar_pts": 5,
+            "num_lidar_pts": 9,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 0,
+            "visibility_token": "3",
+            "previous_visibility_token": "3",
+            "class_name": "pedestrian",
+            "distance_m": 19.243,
+            "speed_mps": 1.209,
+            "front_lateral_speed_mps": -0.074,
+            "previous_keyframe_displacement_m": 0.605,
+            "moved_at_least_2m": false,
+            "previous_usable_fov_cameras": [],
+            "current_usable_fov_cameras": []
+          },
+          {
+            "instance_token": "56ea1cd4d35844469618f3f218ea2018",
+            "track_annotation_count": 15,
+            "previous_num_lidar_pts": 3,
+            "num_lidar_pts": 3,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 0,
+            "visibility_token": "1",
+            "previous_visibility_token": "1",
+            "class_name": "pedestrian",
+            "distance_m": 35.48,
+            "speed_mps": 1.564,
+            "front_lateral_speed_mps": -0.113,
+            "previous_keyframe_displacement_m": 0.783,
+            "moved_at_least_2m": false,
+            "previous_usable_fov_cameras": [],
+            "current_usable_fov_cameras": []
+          },
+          {
+            "instance_token": "50004fd968b2449cb6e3b30d608c6155",
+            "track_annotation_count": 14,
+            "previous_num_lidar_pts": 5,
+            "num_lidar_pts": 8,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 0,
+            "visibility_token": "4",
+            "previous_visibility_token": "4",
+            "class_name": "pedestrian",
+            "distance_m": 19.724,
+            "speed_mps": 1.16,
+            "front_lateral_speed_mps": -0.132,
+            "previous_keyframe_displacement_m": 0.58,
+            "moved_at_least_2m": false,
+            "previous_usable_fov_cameras": [],
+            "current_usable_fov_cameras": []
+          }
+        ]
+      }
+    },
+    {
+      "scene_name": "scene-1070",
+      "scene_token": "85889db3628342a482c5c0255e5347e9",
+      "log_token": "e55205b1f2894b49957905d7ddfdb96d",
+      "description": "Night, congestion, peds, motorcycle",
+      "location": "singapore-hollandvillage",
+      "description_tags": {
+        "night": true,
+        "rain": false
+      },
+      "frames": [
+        {
+          "sample_token": "5e0802535c0548728901a834f82b1c4f",
+          "timestamp": 1542799658948454,
+          "phase": "clean",
+          "step": 0
+        },
+        {
+          "sample_token": "f4f8526c8658489e955b8cef106693e9",
+          "timestamp": 1542799659398554,
+          "phase": "blind",
+          "step": 1
+        },
+        {
+          "sample_token": "42458a1ffa43421cb16ef1038e31217d",
+          "timestamp": 1542799659948240,
+          "phase": "blind",
+          "step": 2
+        },
+        {
+          "sample_token": "32e18b5a714f49d187f4890ddae6c63e",
+          "timestamp": 1542799660448104,
+          "phase": "blind",
+          "step": 3
+        }
+      ],
+      "front_vru_moved_at_least_2m": false,
+      "admitted_front_vru_moved_at_least_2m": false,
+      "admitted_front_vru_motion": true,
+      "first_blind_step_admitted_motion": true,
+      "first_blind_step_admitted_same_front_instance": true,
+      "history_timing_by_blind_step": {
+        "1": {
+          "admitted_500ms": true,
+          "oldest_previous_sensor": "CAM_FRONT_LEFT",
+          "oldest_previous_sensor_age_us": 493710,
+          "lidar_age_us": 450100,
+          "sample_age_us": 450100,
+          "included_previous_front": true
+        },
+        "2": {
+          "admitted_500ms": false,
+          "oldest_previous_sensor": "CAM_FRONT_LEFT",
+          "oldest_previous_sensor_age_us": 593396,
+          "lidar_age_us": 549686,
+          "sample_age_us": 549686,
+          "included_previous_front": false
+        },
+        "3": {
+          "admitted_500ms": false,
+          "oldest_previous_sensor": "CAM_FRONT_LEFT",
+          "oldest_previous_sensor_age_us": 543260,
+          "lidar_age_us": 499864,
+          "sample_age_us": 499864,
+          "included_previous_front": false
+        }
+      },
+      "selection_vrus_by_blind_step": {
+        "1": [
+          {
+            "instance_token": "b3193c72fb9b4a3a9b9b0e6e1db50b27",
+            "track_annotation_count": 18,
+            "previous_num_lidar_pts": 4,
+            "num_lidar_pts": 5,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 0,
+            "visibility_token": "3",
+            "previous_visibility_token": "3",
+            "class_name": "pedestrian",
+            "distance_m": 28.469,
+            "speed_mps": 1.339,
+            "front_lateral_speed_mps": 0.043,
+            "previous_keyframe_displacement_m": 0.603,
+            "moved_at_least_2m": false,
+            "previous_usable_fov_cameras": [
+              "CAM_FRONT"
+            ],
+            "current_usable_fov_cameras": []
+          }
+        ],
+        "2": [
+          {
+            "instance_token": "b3193c72fb9b4a3a9b9b0e6e1db50b27",
+            "track_annotation_count": 18,
+            "previous_num_lidar_pts": 5,
+            "num_lidar_pts": 6,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 0,
+            "visibility_token": "3",
+            "previous_visibility_token": "3",
+            "class_name": "pedestrian",
+            "distance_m": 24.151,
+            "speed_mps": 1.269,
+            "front_lateral_speed_mps": 0.04,
+            "previous_keyframe_displacement_m": 0.698,
+            "moved_at_least_2m": false,
+            "previous_usable_fov_cameras": [],
+            "current_usable_fov_cameras": []
+          }
+        ],
+        "3": [
+          {
+            "instance_token": "b3193c72fb9b4a3a9b9b0e6e1db50b27",
+            "track_annotation_count": 18,
+            "previous_num_lidar_pts": 6,
+            "num_lidar_pts": 8,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 1,
+            "visibility_token": "3",
+            "previous_visibility_token": "3",
+            "class_name": "pedestrian",
+            "distance_m": 20.362,
+            "speed_mps": 1.266,
+            "front_lateral_speed_mps": 0.031,
+            "previous_keyframe_displacement_m": 0.633,
+            "moved_at_least_2m": false,
+            "previous_usable_fov_cameras": [],
+            "current_usable_fov_cameras": []
+          }
+        ]
+      }
+    },
+    {
+      "scene_name": "scene-0638",
+      "scene_token": "f5b29a1e09d04355adcd60ab72de006b",
+      "log_token": "01ebe4444f624b4699ec6bf58837b153",
+      "description": "Rain, turn left, water reflections, jaywalker, parked cars",
+      "location": "boston-seaport",
+      "description_tags": {
+        "night": false,
+        "rain": true
+      },
+      "frames": [
+        {
+          "sample_token": "911e4ccbf49241e1aa69406f7a9af1f5",
+          "timestamp": 1537296201799917,
+          "phase": "clean",
+          "step": 0
+        },
+        {
+          "sample_token": "039750d0ea984e26bf4526b6c5fa4b14",
+          "timestamp": 1537296202199662,
+          "phase": "blind",
+          "step": 1
+        },
+        {
+          "sample_token": "23cc2b1341714461966e86698c5e0194",
+          "timestamp": 1537296202698987,
+          "phase": "blind",
+          "step": 2
+        },
+        {
+          "sample_token": "84af29b75f574909ba5cbf77c6edf2b7",
+          "timestamp": 1537296203198874,
+          "phase": "blind",
+          "step": 3
+        }
+      ],
+      "front_vru_moved_at_least_2m": false,
+      "admitted_front_vru_moved_at_least_2m": false,
+      "admitted_front_vru_motion": true,
+      "first_blind_step_admitted_motion": true,
+      "first_blind_step_admitted_same_front_instance": true,
+      "history_timing_by_blind_step": {
+        "1": {
+          "admitted_500ms": true,
+          "oldest_previous_sensor": "CAM_FRONT_LEFT",
+          "oldest_previous_sensor_age_us": 444863,
+          "lidar_age_us": 399745,
+          "sample_age_us": 399745,
+          "included_previous_front": true
+        },
+        "2": {
+          "admitted_500ms": false,
+          "oldest_previous_sensor": "CAM_FRONT_LEFT",
+          "oldest_previous_sensor_age_us": 544188,
+          "lidar_age_us": 499325,
+          "sample_age_us": 499325,
+          "included_previous_front": false
+        },
+        "3": {
+          "admitted_500ms": false,
+          "oldest_previous_sensor": "CAM_FRONT_LEFT",
+          "oldest_previous_sensor_age_us": 544075,
+          "lidar_age_us": 499887,
+          "sample_age_us": 499887,
+          "included_previous_front": false
+        }
+      },
+      "selection_vrus_by_blind_step": {
+        "1": [
+          {
+            "instance_token": "b87c13758b6543f890b9e3bcefcf3e05",
+            "track_annotation_count": 19,
+            "previous_num_lidar_pts": 1,
+            "num_lidar_pts": 3,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 0,
+            "visibility_token": "2",
+            "previous_visibility_token": "2",
+            "class_name": "pedestrian",
+            "distance_m": 36.876,
+            "speed_mps": 1.652,
+            "front_lateral_speed_mps": -1.179,
+            "previous_keyframe_displacement_m": 0.66,
+            "moved_at_least_2m": false,
+            "previous_usable_fov_cameras": [
+              "CAM_FRONT"
+            ],
+            "current_usable_fov_cameras": []
+          }
+        ],
+        "2": [
+          {
+            "instance_token": "b87c13758b6543f890b9e3bcefcf3e05",
+            "track_annotation_count": 19,
+            "previous_num_lidar_pts": 3,
+            "num_lidar_pts": 3,
+            "previous_num_radar_pts": 0,
+            "num_radar_pts": 0,
+            "visibility_token": "2",
+            "previous_visibility_token": "2",
+            "class_name": "pedestrian",
+            "distance_m": 34.117,
+            "speed_mps": 1.651,
+            "front_lateral_speed_mps": -1.351,
+            "previous_keyframe_displacement_m": 0.824,
+            "moved_at_least_2m": false,
+            "previous_usable_fov_cameras": [],
+            "current_usable_fov_cameras": [
+              "CAM_FRONT_RIGHT"
+            ]
+          }
+        ],
+        "3": []
+      }
+    }
+  ]
+}
