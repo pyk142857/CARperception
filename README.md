@@ -1,5 +1,7 @@
 # CARperception
 
+[连续前视致盲的 2 s 运动补偿与软降权回放](perception_lab/reports/bev_ghosting_extended_mini_20261128/report.md) · [RTX 4090 原生三分支入口](perception_lab/instruction/20261128_02_extended_bev_ghosting_mini.md)
+
 **2026-10-19 优化复核**：[中心修正后的重新评价](perception_lab/reports/center_reassessment_20261019/analysis-report.md)已完成三组几何对比及十次官方检测评价。FP16 中心 P95 仍超过0.2米，两组 pooling 不采用结论不变；下述 GRAE 加速结果对应原冻结输入，修正输入的跟踪等价及性能验收待补。
 
 **2026-10-19 回放修正**：已定位冻结 BEVFusion→GRAE 六相机框整体偏高的中心高度约定问题，新增[对齐版回放与验证说明](perception_lab/reports/rerun_alignment_20261019/report.md)。修正仅用于显示，原始预测与历史评测保留。

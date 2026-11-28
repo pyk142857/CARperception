@@ -1,0 +1,29 @@
+{
+  "protocol": "mini_val disjoint 1-anchor + 3-blind windows; raw-point I/O only",
+  "half_angle_deg": 30.0,
+  "max_prior_sweeps": 9,
+  "scenes": [
+    {
+      "scene": "scene-0103",
+      "keyframes": 40,
+      "windows": 10,
+      "trailing_frames": 0
+    },
+    {
+      "scene": "scene-0916",
+      "keyframes": 41,
+      "windows": 10,
+      "trailing_frames": 1
+    }
+  ],
+  "windows": 20,
+  "blind_frames": 60,
+  "load_operations": 600,
+  "pre_fault_loads": 180,
+  "raw_returns": 20833344,
+  "removed_native": 2760467,
+  "removed_extra_current_sector": 20905,
+  "kept_returns": 18051972,
+  "staged_returns_in_current_sector": 0,
+  "unique_physical_scans": 598
+}

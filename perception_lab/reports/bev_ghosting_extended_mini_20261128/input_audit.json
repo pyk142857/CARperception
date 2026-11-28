@@ -1,0 +1,75 @@
+{
+  "dataset": "nuScenes v1.0-mini official mini_val",
+  "protocol": "one_clean_three_blind_v1",
+  "scope": "Decoded raw images and raw pre-accumulation point inputs. No model forward, TP, FP or inference-time measurement.",
+  "gpu_forward": {
+    "status": "unavailable",
+    "torch_version": "2.6.0+cpu",
+    "cuda_device_count": 0,
+    "r50_checkpoint_sha256": "4006d4b4cb74f16d1e1d1be2689eae4418fe4050bce07394f202fae2e4648376"
+  },
+  "conditions": {
+    "front-black": {
+      "sweeps_requested": 9,
+      "frames": 80,
+      "clean_anchors": 20,
+      "blind_frames": 60,
+      "decoded_images": 480,
+      "CAM_FRONT_black_verified": 60,
+      "unchanged_images_verified": 420,
+      "scenes": [
+        "scene-0103",
+        "scene-0916"
+      ],
+      "num_windows": 20,
+      "historical_scan_uses_all_windows": 702,
+      "t3_minus_t0_s": [
+        1.399019,
+        1.60084
+      ],
+      "worst_case_t3_anchor_in_2s": true,
+      "sensor_manifest_sha256": "04fe257b5f849444833dab0ae61384a83efb626d697f6c78fc2c60b5adecb55c",
+      "audit_sha256": "848897cc822e505604c1da3d5186d64d3d04f1721bc21b1b218af11fb3871990"
+    },
+    "front-black-sector": {
+      "sweeps_requested": 9,
+      "frames": 80,
+      "clean_anchors": 20,
+      "blind_frames": 60,
+      "decoded_images": 480,
+      "CAM_FRONT_black_verified": 60,
+      "unchanged_images_verified": 420,
+      "scenes": [
+        "scene-0103",
+        "scene-0916"
+      ],
+      "num_windows": 20,
+      "historical_scan_uses_all_windows": 702,
+      "t3_minus_t0_s": [
+        1.399019,
+        1.60084
+      ],
+      "worst_case_t3_anchor_in_2s": true,
+      "sensor_manifest_sha256": "04fe257b5f849444833dab0ae61384a83efb626d697f6c78fc2c60b5adecb55c",
+      "audit_sha256": "77116413124efa3f4a4d6b9e081051c7f3c8c34b3546967b700c3611d01f36c0",
+      "current_blind_sweeps": {
+        "count": 60,
+        "distinct_scans": 60,
+        "prefault_scans_consumed_and_masked": 0,
+        "raw_points": 2083328,
+        "removed_native": 276083,
+        "removed_extra_current_sector": 0,
+        "kept_points": 1807245
+      },
+      "consumed_historical_blind_sweeps": {
+        "count": 540,
+        "distinct_scans": 539,
+        "prefault_scans_consumed_and_masked": 180,
+        "raw_points": 18750016,
+        "removed_native": 2484384,
+        "removed_extra_current_sector": 20905,
+        "kept_points": 16244727
+      }
+    }
+  }
+}

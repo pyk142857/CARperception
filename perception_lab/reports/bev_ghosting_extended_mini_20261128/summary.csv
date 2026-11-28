@@ -1,0 +1,10 @@
+mode,is_native_faulted_forward,branch,front_GT,front_TP,front_FP,A_GT,A_TP,A_GT_instances,A_TP_instances,B_reserved_sites,B_reserved_FP,B_future_sites,B_future_FP,B_GT_only_sites,B_GT_only_FP
+clean,false,current,168,148,19,0,0,0,0,0,0,5,0,13,0
+clean,false,velocity,168,150,25,0,0,0,0,0,0,5,0,13,0
+clean,false,velocity_soft,168,150,24,0,0,0,0,0,0,5,0,13,0
+front-box-removal,false,current,168,0,0,0,0,0,0,0,0,5,0,13,0
+front-box-removal,false,velocity,168,64,7,0,0,0,0,0,0,5,0,13,0
+front-box-removal,false,velocity_soft,168,64,7,0,0,0,0,0,0,5,0,13,0
+front-box-removal-sector,false,current,168,0,0,82,0,26,0,7,0,5,0,13,0
+front-box-removal-sector,false,velocity,168,64,7,82,40,26,15,7,0,5,0,13,0
+front-box-removal-sector,false,velocity_soft,168,64,7,82,40,26,15,7,0,5,0,13,0

@@ -1,0 +1,33 @@
+{
+  "source": "https://motional-nuscenes.s3.amazonaws.com/public/v1.0/v1.0-mini.tgz",
+  "official_model_link": "https://nvidia.box.com/shared/static/vc1ezra9kw7gu7wg3v8cwuiqshwr8b39",
+  "deployment_git_commit": "a207be17c56ebcbab06f7c14b6c975d9ca5c1055",
+  "deployment_manifest": "perception_lab/reports/deployment_4090_20261008/bevfusion_reference/mini_val/manifest.json",
+  "scope": "all keyframes of scene-0103 and scene-0916; keyframe cameras and LiDAR plus up to 9 LiDAR historical scans",
+  "verified_against_deployment": {
+    "camera_images": 486,
+    "keyframe_lidar": 81,
+    "historical_lidar_sweeps": 703,
+    "mismatches": 0
+  },
+  "independent_followup_scans": {
+    "all_nonterminal_keyframes_following_two": 158,
+    "already_in_deployment_manifest": 154,
+    "extra_scans": {
+      "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151613448363.pcd.bin": "3d9cee40dba20945813a7eb895d89284979420bd538a6d620734890e890ea786",
+      "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151617447350.pcd.bin": "6b54e69eb7e5f1e39551aaf5357bf940d71ffd62c81a0274f3b9eff4fc69649a",
+      "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151620498058.pcd.bin": "798414836e222026025e5b0c8ebb8a4ba1f07e5f2bb65e2d657378b12b59d57e",
+      "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151620548715.pcd.bin": "80ff5a342aa46cb223f2deecda148088a576ff6455d3d46eb312f7701e1f9e6d"
+    }
+  },
+  "missing": 0,
+  "R50": {
+    "checkpoint_file": "bevfusion-det.pth",
+    "bytes": 441109786,
+    "safely_deserialized_state_dict_entries": 713,
+    "sha256": "4006d4b4cb74f16d1e1d1be2689eae4418fe4050bce07394f202fae2e4648376",
+    "cuda_available": false,
+    "local_torch": "2.6.0+cpu",
+    "cuda_device_count": 0
+  }
+}

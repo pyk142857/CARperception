@@ -79,7 +79,7 @@ def sensor_times(info):
     return int(lidar), cams
 
 
-def dataset_for(cfg, args, manifest):
+def dataset_for(cfg, args, manifest, sweep_count=0):
     from mmdet3d.datasets import build_dataset
 
     spec = copy.deepcopy(cfg.data.test)
@@ -93,8 +93,9 @@ def dataset_for(cfg, args, manifest):
         if kind in ("LoadAnnotations3D", "LoadBEVSegmentation", "LoadRadarPointsMultiSweeps"):
             continue
         if kind == "LoadPointsFromMultiSweeps":
-            op.sweeps_num = 0
-            op.pad_empty_sweeps = False
+            op.sweeps_num = sweep_count
+            if not sweep_count:
+                op.pad_empty_sweeps = False
             op.test_mode = True
         if kind == "DefaultFormatBundle3D":
             op.with_gt = False
@@ -140,7 +141,7 @@ def build_detector(cfg, checkpoint, encoders, classes, device, precision):
     return model.cuda(device).eval()
 
 
-def assemble(ds, idx, info, phase, args):
+def assemble(ds, idx, info, phase, args, preserve_sweeps=False):
     from mmcv.parallel import collate, scatter
     from front_dropout import inject_front
 
@@ -152,8 +153,10 @@ def assemble(ds, idx, info, phase, args):
     d = ds.get_data_info(idx)
     d.pop("ann_info", None)
     d.pop("radar", None)
-    d["lidar_path"] = sensor_path(args.dataroot, d["lidar_path"])
-    d["sweeps"] = []
+    # The extended run can substitute *raw* sector-filtered paths here before
+    # any MIT point loader merges sweeps or the detector voxelizes the points.
+    d["lidar_path"] = sensor_path(args.dataroot, info["lidar_path"])
+    d["sweeps"] = info["sweeps"] if preserve_sweeps else []
     d["image_paths"] = [sensor_path(args.dataroot, p) for p in d["image_paths"]]
     front = list(info["cams"]).index("CAM_FRONT")
     ds.pre_pipeline(d)
